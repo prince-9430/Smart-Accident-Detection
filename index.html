@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeRoad - Smart Accident Alert System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- App Header -->
+    <div class="app-header">
+        <div class="logo"><i class="fas fa-shield-alt"></i> SafeRoad </div>
+        <div class="header-buttons">
+            <button id="whatsapp-btn" onclick="shareLocation()"><i class="fab fa-whatsapp"></i></button>
+            <!-- <button id="settings-btn" onclick="configureSOS()"><i class="fas fa-cog"></i></button> -->
+            <button id="sos-btn" onclick="triggerSOS()">SOS</button>
+            <!-- <button onclick="testLocation()">Simulate Accident Zone</button> -->
+        </div>
+    </div>
+
+    <!-- Warning Banner -->
+    <div id="warning-banner" class="hidden">
+        <div class="warning-content">
+            <span class="warning-icon">⚠</span>
+            <div class="warning-text">
+                <strong>Accident Prone Area Ahead!</strong>
+                <p>Please slow down and drive carefully.</p>
+            </div>
+            <button onclick="dismissWarning()">Dismiss</button>
+        </div>
+    </div>
+
+    <!-- SOS Modal -->
+    <div id="sos-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeSOSModal()">&times;</span>
+            <h2>Emergency Options</h2>
+            <p>Choose an action:</p>
+            <button id="ambulance-btn" onclick="callAmbulance()"><i class="fas fa-ambulance"></i> Call Ambulance</button>
+            <button id="police-btn" onclick="callPolice()"><i class="fas fa-user-shield"></i> Call Police</button>
+            <button id="personal-btn" onclick="callPersonalContact()"><i class="fas fa-user-friends"></i> Notify Family (SMS)</button>
+        </div>
+    </div>
+
+    <!-- Map Container -->
+    <div id="map"></div>
+
+    <!-- Speedometer -->
+    <div id="speedometer">
+        <span id="speed-value">0</span>
+        <span class="speed-unit">km/h</span>
+    </div>
+
+    <!-- Report Button -->
+    <button id="report-btn" onclick="reportAccident()"><i class="fas fa-map-marker-alt"></i> Report Spot</button>
+    <!-- Status Indicator -->
+    <div id="status"><i class="fas fa-satellite-dish"></i> Locating you...</div>
+
+    <!-- Voice Command Indicator -->
+    <div id="voice-indicator" class="hidden"><i class="fas fa-microphone"></i> Listening...</div>
+
+    <!-- Scripts -->
+    <!-- REPLACE 'YOUR_API_KEY' WITH YOUR ACTUAL GOOGLE MAPS API KEY -->
+    <script src="script.js"></script>
+    
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBOisWxG0cmH04IWIyLLyO2N8UWB035apY&libraries=visualization&callback=initMap" async defer></script>
+</body>
+</html>

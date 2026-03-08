@@ -1,0 +1,29 @@
+[
+ { "lat":30.7046, "lng":76.7179, "description":"Phase 7 Traffic Lights - Frequent collisions" },
+ { "lat":30.7333, "lng":76.7794, "description":"Airport Road High Speed Stretch" },
+ { "lat":30.6885, "lng":76.7227, "description":"Phase 5 Roundabout Accident Zone" },
+ { "lat":30.7201, "lng":76.7389, "description":"Industrial Area Junction" },
+ { "lat":30.6920, "lng":76.7355, "description":"Sector 70 Crossing" },
+ { "lat":30.7068, "lng":76.7350, "description":"Phase 3B2 Lights - Heavy Traffic" },
+ { "lat":30.6954, "lng":76.7090, "description":"Phase 8 Market Road - Blind Turn" },
+ { "lat":30.7180, "lng":76.7203, "description":"Chandigarh-Mohali Border Road" },
+ { "lat":30.7288, "lng":76.7415, "description":"IT City Road Intersection" },
+ { "lat":30.7000, "lng":76.7250, "description":"Phase 6 Main Road Accident Spot" },
+
+ { "lat":30.7452, "lng":76.6460, "description":"Kharar Bus Stand Chowk - Heavy Traffic Accidents" },
+ { "lat":30.7490, "lng":76.6415, "description":"Kharar-Chandigarh Highway Junction" },
+ { "lat":30.7420, "lng":76.6520, "description":"Kharar Flyover Entry - Sudden Lane Changes" },
+
+ { "lat":30.6675, "lng":76.7250, "description":"Landran Chowk - Busy University Traffic" },
+ { "lat":30.6630, "lng":76.7185, "description":"Landran-Kharar Road Blind Turn" },
+
+ { "lat":30.6580, "lng":76.7040, "description":"Jhanjeri-Landran Road Curve Accident Spot" },
+ { "lat":30.6625, "lng":76.6980, "description":"Jhanjeri University Road High Speed Area" },
+
+ { "lat":30.5905, "lng":76.8430, "description":"Dera Bassi-Zirakpur Highway Accident Zone" },
+ { "lat":30.5880, "lng":76.8455, "description":"Dera Bassi Main Chowk - Traffic Collisions" },
+
+ { "lat":30.6480, "lng":76.8175, "description":"Zirakpur Patiala Chowk - Major Accident Spot" },
+ { "lat":30.6425, "lng":76.8205, "description":"Zirakpur Flyover - High Speed Vehicles" },
+ { "lat":30.6365, "lng":76.8170, "description":"Zirakpur-Ambala Highway Entry Point" }
+]
